@@ -12,6 +12,11 @@ under the license of their source.
 The programs find a file by its address at one commit and check its size and SHA-256, so files that are here are never changed or
 deleted. A changed dictionary gets a new name.
 
+`LANG-english-words.tvd` and `LANG-english-names.tvd` are of another kind, "respell": they do not hold sounds but the spelling with
+which a voice of that language says the English word best, such as `find` = `файнд` for Kazakh. The program replaces the word in the
+text before the voice reads it. The key `#not` lists the text front ends (`frontend` in the voice list, without `fork:`) that say
+English words well by themselves and should not use the file.
+
 ## The .tvd format
 
 Sorted lines `word<TAB>pronunciation`, cut into blocks that are compressed with zlib, then an index of the blocks:

@@ -1,4 +1,4 @@
-Pronunciation dictionaries of Tiny Voca Fast
+Pronunciation dictionaries of Tiny Voca Fast (Settings > Pronunciation dictionaries)
 
 Each file is converted from the source below to the notation of the app's text front end, and only
 the entries that change what the app says are kept (scripts/make_dictionaries.py). The converted
@@ -16,6 +16,36 @@ ru-wiktionary.tvd  Wiktionary contributors, extracted by kaikki.org (wiktextract
                    https://creativecommons.org/licenses/by-sa/4.0/
 ru-openrussian.tvd openrussian.org, exported by https://github.com/Badestrand/russian-dictionary
                    Licence: CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
+
+ar be el es fa fi gu he hi id it ja kk ko lg pl pt sa sr sw ur uz zh:
+*-english-words.tvd, *-english-names.tvd
+                   English words, names and brands, spelled so that the voices of another language say them as in
+                   English. Made for this project by computer: the word list and frequencies are from wordfreq (Robyn
+                   Speer, https://github.com/rspeer/wordfreq, data CC BY-SA 4.0), the division into words and names from
+                   the English Wiktionary through WikiPron (https://github.com/CUNY-CL/wikipron, data CC BY-SA), and the
+                   pronunciations from the CMU Pronouncing Dictionary (Copyright (C) 1993-2015 Carnegie Mellon
+                   University, licence below).  Licence of the files: CC BY-SA 4.0
+                   https://creativecommons.org/licenses/by-sa/4.0/
+
+The CMU Pronouncing Dictionary
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that the
+following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the following
+   disclaimer. The contents of this file are deemed to be source code.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the following
+   disclaimer in the documentation and/or other materials provided with the distribution.
+This work was supported in part by funding from the Defense Advanced Research Projects Agency, the Office of Naval
+Research and the National Science Foundation of the United States of America, and by member companies of the Carnegie
+Mellon Sphinx Speech Consortium. We acknowledge the contributions of many volunteers to the expansion and improvement of
+this dictionary.
+THIS SOFTWARE IS PROVIDED BY CARNEGIE MELLON UNIVERSITY "AS IS" AND ANY EXPRESSED OR IMPLIED WARRANTIES, INCLUDING, BUT
+NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO
+EVENT SHALL CARNEGIE MELLON UNIVERSITY NOR ITS EMPLOYEES BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF
+USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT,
+STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
+ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
 The MIT License (Britfone, RUAccent)
 
