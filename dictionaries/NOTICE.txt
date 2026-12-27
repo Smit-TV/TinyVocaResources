@@ -17,7 +17,7 @@ ru-wiktionary.tvd  Wiktionary contributors, extracted by kaikki.org (wiktextract
 ru-openrussian.tvd openrussian.org, exported by https://github.com/Badestrand/russian-dictionary
                    Licence: CC BY-SA 4.0  https://creativecommons.org/licenses/by-sa/4.0/
 
-ar be el es fa fi gu he hi id it ja kk ko lg pl pt sa sr sw ur uz zh:
+ar (use ar-*-2.tvd, which have more words) be el es fa fi gu he hi id it ja kk ko lg pl pt sa sr sw ur uz zh:
 *-english-words.tvd, *-english-names.tvd
                    English words, names and brands, spelled so that the voices of another language say them as in
                    English. Made for this project by computer: the word list and frequencies are from wordfreq (Robyn
