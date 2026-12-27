@@ -1,0 +1,19 @@
+# TinyVocaResources
+
+Resources that [Tiny Voca Fast for Android](https://github.com/Smit-TV/TinyVocaAndroid) and the Tiny Voca Fast add-on download when a
+user asks for them.
+
+`dictionaries/` holds the pronunciation dictionaries, one `.tvd` file each. They are data only: words and how they are said. Every
+file is converted from an open source; `dictionaries/NOTICE.txt` names the source, author and license of each. The converted files are
+under the license of their source.
+
+The programs find a file by its address at one commit and check its size and SHA-256, so files that are here are never changed or
+deleted. A changed dictionary gets a new name.
+
+## The .tvd format
+
+Sorted lines `word<TAB>pronunciation`, cut into blocks that are compressed with zlib, then an index of the blocks:
+
+    b"TVD1" | u32 index offset | u32 index size | blocks ... | zlib("first word\toffset\tsize\n" ...)
+
+Numbers are little-endian. The reader is `tvf/lexicon.py` and the converter `scripts/make_dictionaries.py` in the app's repository.
