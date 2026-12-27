@@ -17,6 +17,12 @@ which a voice of that language says the English word best, such as `find` = `Ñ„Ð
 text before the voice reads it. The key `#not` lists the text front ends (`frontend` in the voice list, without `fork:`) that say
 English words well by themselves and should not use the file.
 
+`LANG-native-words.tvd` is of the same kind and holds words of the language itself that its voices would say wrong, such as French
+`algorithme` or Polish `popcorn`, with a spelling that they read right.
+
+In languages without spaces between words the key `#first` lists the first characters of all words; the other keys are the first two
+characters of a word, and their value holds `word=spelling` pairs with spaces between them.
+
 ## The .tvd format
 
 Sorted lines `word<TAB>pronunciation`, cut into blocks that are compressed with zlib, then an index of the blocks:

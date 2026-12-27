@@ -27,6 +27,22 @@ ar (use ar-*-2.tvd, which have more words) be el es fa fi gu he hi id it ja kk k
                    University, licence below).  Licence of the files: CC BY-SA 4.0
                    https://creativecommons.org/licenses/by-sa/4.0/
 
+*-native-words.tvd  Words of the language itself that the app's voices would say wrong, spelled so that they say them right. Made for
+                   this project by computer: the pronunciations of the sources below were compared with what the voices' text
+                   front ends say, and only the words that differ were kept (changed: respelled). Sources:
+                   - Wiktionary through WikiPron (https://github.com/CUNY-CL/wikipron), CC BY-SA: bn de el es fa fr gu hi it mr nl pl pt si ta ur
+                   - Montreal Forced Aligner dictionaries, Montreal Corpus Tools (https://github.com/MontrealCorpusTools/mfa-models),
+                     CC BY 4.0: de es fr pl pt ta
+                   - VoxCommunis dictionaries, Emily Ahn and Eleanor Chodroff (in the same place), CC BY 4.0: el hi it ur
+                   - ipa-dict, Copyright (c) 2016 dohliam (https://github.com/open-dict-data/ipa-dict), MIT: fa fr nl or zh; its Dutch
+                     data are from the Instituut voor de Nederlandse Taal (CC BY), its Odia data by psubhashish from Wikimedia
+                     texts, its Mandarin data from kaifangcidian.com and KFCD Pinyin (CC BY 3.0,
+                     https://creativecommons.org/licenses/by/3.0/)
+                   - Bangla and Sinhala lexicons of Google's language-resources (https://github.com/google/language-resources),
+                     Copyright Google, CC BY 4.0: bn si
+                   - phrase-pinyin-data, Copyright (c) 2017 mozillazg (https://github.com/mozillazg/phrase-pinyin-data), MIT: zh
+                   Licence of the files: CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/ ; zh: CC BY 3.0
+
 The CMU Pronouncing Dictionary
 
 Redistribution and use in source and binary forms, with or without modification, are permitted provided that the
@@ -47,7 +63,7 @@ USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEOR
 STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF
 ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
-The MIT License (Britfone, RUAccent)
+The MIT License (Britfone, RUAccent, ipa-dict, phrase-pinyin-data)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
 associated documentation files (the "Software"), to deal in the Software without restriction,
