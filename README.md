@@ -3,6 +3,8 @@
 Resources that [Tiny Voca Fast for Android](https://github.com/Smit-TV/TinyVocaAndroid) and the Tiny Voca Fast add-on download when a
 user asks for them.
 
+`voices/` lists the voices, their authors and licenses; the files themselves are in the [releases](https://github.com/Smit-TV/TinyVocaResources/releases).
+
 `dictionaries/` holds the pronunciation dictionaries, one `.tvd` file each. They are data only: words and how they are said. Every
 file is converted from an open source; `dictionaries/NOTICE.txt` names the source, author and license of each. The converted files are
 under the license of their source.

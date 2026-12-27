@@ -1,0 +1,21 @@
+Voco TTS PT-BR · M1
+
+Adaptação para português brasileiro e pesos M1 publicados por Eliel Tavares (elielsilva).
+
+Modelo base: tiny-voca-english, de oddadmix, sob Apache License 2.0.
+https://huggingface.co/oddadmix/tiny-voca-english
+
+Código de treino e inferência adaptado de Tiny Broca, de brenorb, e da
+arquitetura Tiny Voca, de Muhammed Nazeem (n4ze3m).
+https://github.com/brenorb/tiny-broca
+https://github.com/n4ze3m/tiny-voca
+
+Alterações: ajuste de pesos em inglês para síntese em português brasileiro
+com uma voz M1 e exportação do passo 17.000 para SafeTensors e ONNX.
+
+Dados: Tiny Broca EditionBR (CC BY 4.0), edição do dataset Tiny Broca
+de brenorb (CC BY 4.0), com gravações do Mozilla Common Voice em português
+(CC0 1.0) no lote batch-extra.
+https://huggingface.co/datasets/elielsilva/tiny-broca-editionBR
+https://huggingface.co/datasets/brenorb/tiny-broca
+https://common-voice.github.io/common-voice-docs/en/datasets/

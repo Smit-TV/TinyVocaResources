@@ -1,0 +1,49 @@
+aula-voice
+Copyright 2026 Lucas Ávila
+
+This product includes code from tiny-voca (https://github.com/n4ze3m/tiny-voca),
+Copyright Muhammed Nazeem, licensed under the Apache License, Version 2.0.
+The changed files are src/aula_voice/model.py, src/aula_voice/export.py and
+src/aula_voice/data/prosody.py (from tiny-voca's src/tiny_voca/prepare.py),
+src/aula_voice/train.py, src/aula_voice/losses.py and src/aula_voice/dataset.py
+(from tiny-voca's src/tiny_voca/train.py, losses.py and data.py). The function
+harmonic_train in src/aula_voice/model.py is changed from pulse_train of tiny-voca's
+src/tiny_voca/model.py.
+
+src/aula_voice/data/rmvpe.py is changed from the RMVPE pitch tracker:
+- RMVPE (https://github.com/Dream-High/RMVPE), Copyright the RMVPE authors,
+  licensed under the Apache License, Version 2.0;
+- the copy in RVC (https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI,
+  infer/rmvpe.py), Copyright the RVC-Project contributors, licensed under the MIT License.
+The data pipeline downloads RVC's RMVPE weights (rmvpe.pt, Hugging Face
+lj1995/VoiceConversionWebUI, MIT License) when the RMVPE option is used. The weights are
+not in this repository and are not in the released model: they only make training labels.
+
+The data job of issue #143 (src/aula_voice/data/ming.py and teacher.py) uses:
+- Ming-3.0-tts (https://github.com/inclusionAI/Ming-3.0-tts, code and the weights
+  inclusionAI/Ming-3.0-tts-0.5B), Copyright Ant Group, licensed under the MIT License. Its
+  built-in English voice `UK_George` speaks the training audio of the sets made with
+  `build --teacher ming`. src/aula_voice/data/ming_dtype.patch is a change to Ming's code (the dtype
+  can be chosen) under the same license. The code and weights are not in this repository and are
+  not in the released model.
+- the forced aligner facebook/wav2vec2-xlsr-53-espeak-cv-ft (Hugging Face), licensed under the
+  Apache License, Version 2.0. It only makes training labels (the durations).
+
+The neural G2P (src/aula_voice/g2p) learns from these. The data is not in this repository:
+- Wiktionary (https://en.wiktionary.org), by its editors, as wiktextract parses it (https://kaikki.org),
+  licensed under CC BY-SA 4.0 and the GFDL;
+- Britfone (https://github.com/JoseLlarena/Britfone), by Jose Llarena, licensed under the MIT License;
+- sentences of Tatoeba (https://tatoeba.org, CC BY 2.0 FR), Common Voice 17 (CC0) and LibriTTS-R (CC BY 4.0);
+- sentences of Wikipedia (CC BY-SA 3.0 and GFDL), Stack Exchange (CC BY-SA 3.0 and 4.0) and Project Gutenberg (public domain).
+
+The critics and the losses of src/aula_voice/critics.py are those of Vocos (https://github.com/gemelo-ai/vocos),
+Copyright (c) 2023 Charactr Inc., licensed under the MIT License. Their start weights are those of
+BSC-LT/vocos-mel-22khz (Hugging Face), by the Barcelona Supercomputing Center, licensed under the Apache License,
+Version 2.0. They only train: they are not in this repository and not in the released model.
+
+The critics and the losses of src/aula_voice/bigvgan_critics.py are those of BigVGAN (https://github.com/NVIDIA/BigVGAN),
+Copyright (c) 2024 NVIDIA CORPORATION, which has them from HiFi-GAN (https://github.com/jik876/hifi-gan), Copyright (c)
+2020 Jungil Kong, and Amphion (https://github.com/open-mmlab/Amphion), Copyright (c) 2023 Amphion. Their transform is
+that of nnAudio (https://github.com/KinWaiCheuk/nnAudio), Copyright (c) Kin Wai Cheuk. The start weights are those of
+nvidia/bigvgan_v2_24khz_100band_256x (Hugging Face). All are licensed under the MIT License. They only train: they are not
+in this repository and not in the released model.
