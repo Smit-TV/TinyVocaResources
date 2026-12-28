@@ -1,0 +1,17 @@
+Jahnavi, the Malayalam voice of Malayalam Tiny Voca by AslamSDM
+https://github.com/AslamSDM/malayalam-tiny-voca
+https://huggingface.co/Aslamsdm/malayalam-tiny-voca
+
+Voice model (model.onnx, model.json): CC BY-SA 4.0, see LICENSE-CC-BY-SA-4.0.txt
+https://creativecommons.org/licenses/by-sa/4.0/
+It was trained on Hansda/malayalam-maya2-jahnavi-20h by Tamal Hansda
+(https://huggingface.co/datasets/Hansda/malayalam-maya2-jahnavi-20h), CC BY-SA 4.0,
+synthetic speech from the Jahnavi voice of Maya 2 Native by Maya Research.
+See the dataset page for the sources of its text.
+
+The program it was made with: Apache License 2.0, see LICENSE-Apache-2.0.txt.
+It is based on tiny-voca by n4ze3m (https://github.com/n4ze3m/tiny-voca) and
+tiny-voca-nl by tetsuo (https://github.com/tetsuo/tiny-voca-nl), both Apache-2.0.
+
+Changed for Tiny Voca Fast: converted from PyTorch to ONNX with the author's own
+export program. The converted model is under CC BY-SA 4.0 too.

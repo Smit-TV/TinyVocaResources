@@ -1,0 +1,68 @@
+Mili, the Chinese voice of mili-tts by Kevin Zhou (kevinzhow)
+https://github.com/kevinzhow/mili-tts
+https://huggingface.co/kevinzhow/mili-tts
+
+The voice comes from recordings of the character Tsukuyomi-chan (voice: Rei Yumesaki).
+Her rules apply to this model, to everything that is made from it, and to its speech.
+They are in Japanese in the notice of the author below. In English (a translation, the
+Japanese text counts), it is forbidden to use the speech for these purposes:
+- to criticize or attack people;
+- to call for support of, or opposition to, a political position, a religion or an ideology;
+- to publish strongly provocative content without an age or content restriction;
+- to publish the speech in a way that lets others use it again (giving it away or selling it
+  as material, making other speech synthesis software of it for others to use, and so on).
+Naming the voice is optional (for example "mili-tts: Tsukuyomi-chan"). Commercial use is free.
+Whoever passes the model on must pass on these rules.
+
+Changed for Tiny Voca Fast: converted from GGUF (F16) to ONNX.
+
+---- Notice of the author ----
+
+mili-tts (Python package `mili_tts`, Mandarin module `mili_tts.mili_tts_zh`)
+Copyright 2026 Kevin Zhou and contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Upstream and third-party notices:
+
+1. Acoustic network, source-filter vocoder, training skeleton, and runtime wire format:
+   Derived from simulacra-inc/chibi-tts (Apache License 2.0)
+   https://github.com/simulacra-inc/chibi-tts
+   Exported layout-2 GGUF files use wire-format header keys compatible with
+   simulacra-inc/chibi-runtime (Apache License 2.0)
+   https://github.com/simulacra-inc/chibi-runtime
+
+2. Mandarin text segmentation, pinyin lexicons, and Traditional-to-Simplified tables
+   bundled in zh_frontend:
+   - jieba-rs and jieba dictionary (MIT License)
+     https://github.com/messense/jieba-rs
+   - mozillazg/pinyin-data and mozillazg/phrase-pinyin-data (MIT License)
+     https://github.com/mozillazg/pinyin-data
+     https://github.com/mozillazg/phrase-pinyin-data
+   - BYVoid/OpenCC TSCharacters and TSPhrases (Apache License 2.0)
+     https://github.com/BYVoid/OpenCC
+
+3. Open training corpora and teacher/evaluation resources:
+   - AISHELL-3 Mandarin multi-speaker speech corpus (Apache License 2.0)
+   - kakaobrain/g2pM Chinese Polyphone with Pinyin (CPP) benchmark (Apache License 2.0)
+   - Qwen/Qwen3-TTS (Apache License 2.0)
+   - Tsukuyomi-chan corpus voice attribution & Section 3 usage terms
+     (applies to distributed Tsukuyomi-chan voice GGUF weights, NOT to the
+     Apache-2.0 source code or text-only `mili-yomi-zh` weights):
+     本ソフトウェアおよび付属の音声モデルの音声合成には、フリー素材キャラクター
+     「つくよみちゃん」（© Rei Yumesaki）が無料公開している音声データを使用しています。
+     ■つくよみちゃんコーパス（CV.夢前黎）
+       https://tyc.rei-yumesaki.net/material/corpus/
+     ■夢前黎の音声データの寄せ集め
+       https://tyc.rei-yumesaki.net/material/corpus/yoseatsume/
+     【禁止事項】出力した音声を次の目的で使用することを禁止します。
+     ■人を批判・攻撃すること。（定義はつくよみちゃんキャラクターライセンス
+       https://tyc.rei-yumesaki.net/about/terms/#condition3 に準じます）
+     ■特定の政治的立場・宗教・思想への賛同または反対を呼びかけること。
+     ■刺激の強い表現をゾーニングなしで公開すること。
+     ■他者に対して二次利用を許可する形で公開すること。（出力した音声を素材として
+       配布・販売する、新たな音声合成ソフト類を作り他者に使用させる等）
+     【クレジット表記について】任意（例：mili-tts:つくよみちゃん）
+     【商用利用について】個人・法人問わず制限なし（派生モデル再配布時も本規約を継承）
+     Note: The rice-grain ("mili" / 米粒) icon is the project emblem of mili-tts,
+     not a character voiced by Tsukuyomi-chan.
