@@ -1,0 +1,32 @@
+# 出典と変更点
+
+## 配布するモデル
+
+[simulacra-inc/chibi-tts](https://github.com/simulacra-inc/chibi-tts/tree/3434ee5d6ce0ce844a524ae7e73387c321b34867) の公開チェックポイントを追加学習した非公式モデルです。上流の著者は Sakasegawa、Muhammed Nazeem です。上流のコードは Muhammed Nazeem（n4ze3m）の [tiny-voca](https://github.com/n4ze3m/tiny-voca) を起点にしています。いずれも Apache-2.0 です。[ライセンス全文](LICENSE) を同梱しています。
+
+- `model/model.safetensors` は新しい話者を追加し、共有パラメーターを含めて1,000ステップ学習した重みです。ファイルのメタデータに変更内容を記録しました。
+- `model/config.json` は話者、位相ノイズの設定、ステップ数、モデル名、出典を更新しています。学習時の追加話者IDは `i1`、配布時は `shiori` です。上流のクレジットはベースモデルの作成時のものです。
+- 教師音声用の文章は [chibi-tts corpus](https://github.com/simulacra-inc/chibi-tts/tree/3434ee5d6ce0ce844a524ae7e73387c321b34867/src/chibi_tts/corpus)（CC0-1.0）を使用しました。
+
+## 8bit 版の追加配布物
+
+- `shiori.gguf` は上記の追加学習済みモデルを、`yomi.gguf` は [chibi-yomi](https://huggingface.co/simulacra-inc/chibi-yomi/tree/d76d99c3c193db5bdd3086cb1723e80fb70749fd) のモデルを、それぞれ GGUF に変換して q8 量子化したものです。英単語辞書は同じ版の words.tsv を使用しています。いずれも Apache-2.0 です。
+- Node.js 版の ZIP は [chibi-runtime 0.6.0](https://www.npmjs.com/package/chibi-runtime/v/0.6.0)（Apache-2.0）を含みます。Copilot 版では同パッケージの音声合成と読み推定に必要な部分を取り出し、Speaker の読み込み処理とファイル配置をオフライン実行用に変更しました。GGUF と WebAssembly は JSON 内に格納し、辞書は words.txt として収録しています。
+- Python 用の shiori-model.zip には8bit 版のファイルを含みません。
+
+## 学習用のモデルとツール
+
+以下のツールを学習で使用しました。教師音声のデータセットは同梱していません。取得や利用の際は各配布元の条件をご確認ください。
+
+| 用途 | 使用したもの |
+| --- | --- |
+| 読みとアクセント | [chibi-yomi](https://github.com/simulacra-inc/chibi-yomi) |
+| 参照音声の設計 | [Qwen3-TTS VoiceDesign](https://huggingface.co/Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign) |
+| 教師音声の合成 | [Irodori-TTS v5-Small](https://huggingface.co/Aratako/Irodori-TTS-v5-Small)、[Semantic-DACVAE](https://huggingface.co/Aratako/Semantic-DACVAE-Japanese-32dim)、[SilentCipher](https://github.com/SesameAILabs/silentcipher) |
+| 音素の検査と位置合わせ | [日本語 HuBERT](https://huggingface.co/prj-beatrice/japanese-hubert-base-phoneme-ctc-v4) |
+| ピッチと声質の検査 | [torchfcpe](https://github.com/CNChTu/FCPE)、[Resemblyzer](https://github.com/resemble-ai/Resemblyzer)、[Praat](https://www.fon.hum.uva.nl/praat/)、[Parselmouth](https://github.com/YannickJadoul/Parselmouth) |
+
+Irodori-TTS v5-Small の配布元は、本人の明示的な同意のない声の複製やなりすまし、人を欺く目的での合成音声の作成などを禁じています。[配布元の利用条件](https://huggingface.co/Aratako/Irodori-TTS-v5-Small#license--ethical-restrictions) を参照してください。
+
+
+Shiori by libratechw, https://github.com/libratechw/shiori-for-chibi-tts, Apache-2.0. Changed for Tiny Voca Fast: q8/shiori.gguf converted to ONNX; only shiori is offered.

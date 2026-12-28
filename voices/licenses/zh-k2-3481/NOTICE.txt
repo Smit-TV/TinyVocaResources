@@ -1,0 +1,57 @@
+AI Maid K2-3481 for Tiny Voca
+Copyright 2026 uezo (https://x.com/uezochan)
+
+The English voice is adapted from tiny-voca by Muhammed Nazeem.
+https://huggingface.co/n4ze3m/tiny-voca
+The Mandarin voice is adapted from tiny-voca-zh by xiaoliukuailiu.
+https://github.com/xiaoliukuailiu/tiny-voca-zh
+Both base projects provide their code and weights under Apache License 2.0.
+See the repository, licenses/tiny-voca-en.txt and licenses/tiny-voca-zh.txt.
+
+Each checkpoint retains a single voice adapted to K2-3481. Changes include
+ONNX export, weight-only INT8 and INT4 quantization, offline text processing,
+and a Mandarin pronunciation dictionary for embedded Latin words. Selected
+source files are combined or adapted for the included examples.
+
+The English front end includes dizione (the repository, licenses/dizione.txt) with built
+CMUdict and Wikipedia Homograph Data. See en/phonemizer/LICENSE.cmudict,
+en/phonemizer/LICENSE.homograph-data and en/phonemizer/sources.json.
+Mandarin processing includes pypinyin (the repository, licenses/pypinyin.txt) and selected
+names from the public-domain CedPane dictionary. See the repository, licenses/CedPane/
+for the version, changes and original public-domain dedication.
+
+K2 source: https://huggingface.co/uezo/maid-k2-3481-multilingual
+Only the English and Mandarin subsets were used. The training lists include
+transcripts from the source labels with additional alignment and split
+information. Original training recordings and Style-Bert-VITS2 weights are
+not included. The source notice is reproduced in the repository, licenses/K2-NOTICE.
+The CMU ARCTIC license is reproduced in the repository, licenses/cmu_arctic.txt.
+
+Changed for Tiny Voca Fast: the FP32 ONNX file draws its noise itself instead of taking it as an input.
+
+---- the repository, licenses/K2-NOTICE ----
+
+AI Maid K2-3481 Multilingual
+Copyright 2026 uezo (https://x.com/uezochan)
+
+This product includes a Style-Bert-VITS2 voice model and its training data,
+licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes software and data developed by third parties:
+
+- Bert-VITS2 2.1 base model, via litagin/Style-Bert-VITS2-1.0-base
+  (CC0 1.0). Original authors: Fish Audio and the Bert-VITS2 contributors.
+- Japanese speech generated with Irodori-TTS v4.1 Small (Aratako), MIT License.
+- English and Mandarin speech generated with Qwen3-TTS (Qwen Team, Alibaba),
+  Apache License 2.0.
+- AICA corpus by reinehonoka (developer of the AI VTuber 零音ほのか), CC0 1.0.
+  https://github.com/reinehonoka/aica-corpus
+- ITA corpus, Unlicense. https://github.com/mmorise/ita-corpus
+- THCHS-30 prompt text by Dong Wang, Xuewei Zhang and Zhiyong Zhang,
+  CSLT, Tsinghua University, Apache License 2.0. https://www.openslr.org/18/
+- CMU ARCTIC prompt text, Copyright (c) 2003 Carnegie Mellon University,
+  under the CMU ARCTIC license reproduced in corpus/the repository, licenses/cmu_arctic.txt.
+  Original authors: John Kominek and Alan W. Black.
+  Modification: audio and speaker metadata are omitted, file names are
+  converted to keys such as CMU_ARCTIC_A0001, and the prompts are used as
+  text for newly synthesized speech.
