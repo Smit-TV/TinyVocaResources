@@ -1,0 +1,10 @@
+Xajja 1 Kangwan (the larger edition), a Thai voice by Eggchad
+https://huggingface.co/Eggchad/xajja-1-kangwan
+Voice: Apache-2.0 (see LICENSE-Apache-2.0.txt)
+
+The voice is synthetic: it was trained on speech made with VoxCPM2 and is not a real person.
+The network follows TinyVoca-Vi (https://github.com/datmt/tiny-voca-vi), which is built on tiny-voca by Muhammed Nazeem
+(https://github.com/n4ze3m/tiny-voca), both Apache-2.0.
+
+Changed for Tiny Voca Fast: converted from voice.bin to ONNX; four settings of the feeling (neutral, sad, excited, scolding) as four voices;
+the pitch can be changed; without the author's finish (tone, compressor, room).

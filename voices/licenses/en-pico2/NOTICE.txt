@@ -1,0 +1,9 @@
+tiny-voca-pico, version 2, by Sebastian Bodza (SebastianBodza)
+https://huggingface.co/SebastianBodza/tiny-voca-pico
+License: Apache-2.0 (see LICENSE)
+
+A pruned and retrained version of tiny-voca by Muhammed Nazeem (n4ze3m), Apache-2.0:
+https://github.com/n4ze3m/tiny-voca
+Its dataset: "tiny-voca dataset, Muhammed Nazeem", CC BY 4.0.
+
+This is the author's 8-bit model, unchanged (onnx/model_int8.onnx).

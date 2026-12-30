@@ -1,6 +1,6 @@
 # Voices
 
-The files of 250 voice packages with 769 speakers, as Tiny Voca Fast installs them. They are assets of the release
+The files of 259 voice packages with 784 speakers, as Tiny Voca Fast installs them. They are assets of the release
 [voices-1](https://github.com/Smit-TV/TinyVocaResources/releases/tag/voices-1), named `package.file`: `en-ada.model.onnx` is `model.onnx`
 of the package `en-ada`.
 
@@ -70,6 +70,7 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `en-narrator` | English: male narrator | 1 | [github.com/Smit-TV/TinyVocaResources](https://github.com/Smit-TV/TinyVocaResources) | Free license, for non-commercial use only. Made by Smit TV with Tiny Voca Voice Creator; source: VoxCPM2 [texts](licenses/en-narrator) |
 | `en-parlando` | English: Parlando 5M | 3 | [DanielSuncost/parlando-5m](https://huggingface.co/DanielSuncost/parlando-5m) | Apache-2.0 (DanielSuncost; its neutral style only, weights in 16 bits) [texts](licenses/DanielSuncost__parlando-5m) [texts](licenses/en-parlando) |
 | `en-phonemizer` | English pronunciation dictionary (dizione) | - | [n4ze3m/tiny-voca](https://huggingface.co/n4ze3m/tiny-voca) | Apache-2.0; CMUdict and homograph data, see sources.json [texts](licenses/n4ze3m__tiny-voca) |
+| `en-pico2` | English: tiny-voca-pico, version 2 (F2, M2) | 2 | [SebastianBodza/tiny-voca-pico](https://huggingface.co/SebastianBodza/tiny-voca-pico) | Apache-2.0 (Sebastian Bodza; based on tiny-voca by n4ze3m, Apache-2.0) [texts](licenses/en-pico2) |
 | `en-pico` | English: tiny-voca-pico, faster (F2, M2) | 2 | [SebastianBodza/tiny-voca-pico](https://huggingface.co/SebastianBodza/tiny-voca-pico) | Apache-2.0 (Sebastian Bodza; based on tiny-voca by n4ze3m, Apache-2.0) [texts](licenses/en-pico) |
 | `en-pocket` | English: pocket-voices | 2 | [datmt24/pocket-voices](https://huggingface.co/datmt24/pocket-voices) | Apache-2.0 [texts](licenses/datmt24__pocket-voices) [texts](licenses/en-pocket) |
 | `en-sakhiya` | English: Sakhiya Laya EN | 1 | [NikitHamal/sakhiya-laya-en](https://huggingface.co/NikitHamal/sakhiya-laya-en) | Voice by Sakhiya (Nikit Hamal, https://github.com/NikitHamal/Sakhiya), Sakhiya Preview Model License 2.0: not for commercial use, not for training other voices, not for imitating real people. Say that the speech is synthetic where it could be taken for a person's [texts](licenses/en-sakhiya) |
@@ -234,6 +235,9 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `sw-tinyvoca` | Kiswahili: tiny-voca-swahili, 7 voices | 7 | [adoamesh/tiny-voca-swahili](https://huggingface.co/adoamesh/tiny-voca-swahili) | CC-BY-SA-4.0 [texts](licenses/adoamesh__tiny-voca-swahili) |
 | `ta-indic` | தமிழ்: tiny-voca-indic-30m | 1 | [RL10x/tiny-voca-indic-30m](https://huggingface.co/RL10x/tiny-voca-indic-30m) | CC-BY-4.0 (RL10x; recordings: AI4Bharat Rasa) [texts](licenses/RL10x__tiny-voca-indic-30m) |
 | `te-tinyvoca` | తెలుగు: telugu-tiny-voca | 2 | [JaiJaya/telugu-tiny-voca](https://huggingface.co/JaiJaya/telugu-tiny-voca) | Apache-2.0 [texts](licenses/JaiJaya__telugu-tiny-voca) [texts](licenses/te-tinyvoca) |
+| `th-anu` | ไทย: Xajja 1 Anu (อณู) | 4 | [Eggchad/xajja-1-anu](https://huggingface.co/Eggchad/xajja-1-anu) | Apache-2.0 (Eggchad; synthetic voice, learned from VoxCPM2) [texts](licenses/th-anu) |
+| `th-kangwan` | ไทย: Xajja 1 Kangwan (กังวาน) | 4 | [Eggchad/xajja-1-kangwan](https://huggingface.co/Eggchad/xajja-1-kangwan) | Apache-2.0 (Eggchad; synthetic voice, learned from VoxCPM2) [texts](licenses/th-kangwan) |
+| `th-words` | ไทย: words of Xajja | 0 | [Eggchad/xajja-tts](https://huggingface.co/Eggchad/xajja-tts) | CC BY-SA 4.0 (Wiktionary contributors, FastThaiG2P, Xajja TTS) [texts](licenses/th-words) |
 | `th-xajja` | ไทย: Xajja TTS (สัจจะ) | 1 | [Eggchad/xajja-tts](https://huggingface.co/Eggchad/xajja-tts) | Apache-2.0 (Xajja TTS project; synthetic voice). List of words: CC BY-SA 4.0 (Wiktionary contributors, FastThaiG2P, Xajja TTS) [texts](licenses/Eggchad__xajja-tts) [texts](licenses/th-xajja) |
 | `tr-clarvia` | Türkçe: Clarvia, 10 ses | 10 | [wite-tech/clarvia-tts-tiny](https://huggingface.co/wite-tech/clarvia-tts-tiny) | Apache-2.0 [texts](licenses/wite-tech__clarvia-tts-tiny) |
 | `tr-tinyvoca` | Türkçe: tiny-voca-turkish (kadın, erkek) | 2 | [oddadmix/tiny-voca-turkish](https://huggingface.co/oddadmix/tiny-voca-turkish) | Apache-2.0 [texts](licenses/oddadmix__tiny-voca-turkish) |
@@ -250,7 +254,9 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `zh-chibi-zh` | 中文：chibi-zh | 1 | [github.com/vorojar/chibi-zh](https://github.com/vorojar/chibi-zh) | Apache-2.0 (vorojar; chibi-tts by Simulacra) [texts](licenses/github.com__vorojar__chibi-zh) [texts](licenses/zh-chibi-zh) |
 | `zh-feixiao` | 中文：tiny-voca-zh（feixiao） | 4 | [github.com/feixiao/tiny-voca-zh](https://github.com/feixiao/tiny-voca-zh) | Apache-2.0 [texts](licenses/github.com__feixiao__tiny-voca-zh) |
 | `zh-k2-3481` | 中文：AI女仆 K2-3481 | 1 | [uezo/maid-k2-3481-tiny-voca](https://huggingface.co/uezo/maid-k2-3481-tiny-voca) | Apache-2.0 (uezo; based on tiny-voca-zh by xiaoliukuailiu). A designed voice of no real person [texts](licenses/zh-k2-3481) |
+| `zh-linxi2` | 中文：mili-tts，林溪（第2版） | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Apache-2.0 (kevinzhow); learned from Qwen3-TTS, Apache-2.0 (a synthetic voice) [texts](licenses/zh-linxi2) |
 | `zh-linxi` | 中文：mili-tts，林溪 | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Apache-2.0 (kevinzhow); learned from Qwen3-TTS, Apache-2.0 (a synthetic voice) [texts](licenses/zh-linxi) |
+| `zh-luchuan2` | 中文：mili-tts，陆川（第2版） | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Apache-2.0 (kevinzhow); learned from Qwen3-TTS, Apache-2.0 (a synthetic voice) [texts](licenses/zh-luchuan2) |
 | `zh-luchuan` | 中文：mili-tts，陆川 | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Apache-2.0 (kevinzhow); learned from Qwen3-TTS, Apache-2.0 (a synthetic voice) [texts](licenses/zh-luchuan) |
 | `zh-mili` | 中文：Mili（つくよみちゃん） | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Tsukuyomi-chan Corpus Terms (voice: Rei Yumesaki, https://tyc.rei-yumesaki.net/); model by kevinzhow, Apache-2.0. Do not use the speech to attack or criticize people, to support or oppose politics, religions or ideologies, for strong content without an age restriction, or as voice material for others. [texts](licenses/zh-mili) |
 | `zh-mix` | 中文和英文：tiny-voca-mix | 2 | [github.com/huyyxy/tiny-voca-mix](https://github.com/huyyxy/tiny-voca-mix) | Apache-2.0 [texts](licenses/github.com__huyyxy__tiny-voca-mix) |
@@ -258,7 +264,10 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `zh-qora` | 中文: qora-voca-zh | 3 | [github.com/ValueMoonLab/qora-voca-zh](https://github.com/ValueMoonLab/qora-voca-zh) | Apache-2.0 [texts](licenses/github.com__ValueMoonLab__qora-voca-zh) |
 | `zh-small` | 中文: small_tts | 7 | [github.com/andrijaster/small_tts](https://github.com/andrijaster/small_tts) | small_tts model licence: not for commercial use (Copyright (c) 2026 Factory Group, Belgrade, Serbia, https://github.com/andrijaster/small_tts; converted to ONNX, the same terms). Recordings: FLEURS-R, CC-BY-4.0 [texts](licenses/github.com__andrijaster__small_tts) |
 | `zh-song` | 中文：tiny-voca-zh（songLucas） | 2 | [songLucasXXX/tiny-voca-zh](https://huggingface.co/songLucasXXX/tiny-voca-zh) | Apache-2.0 (songLucasXXX) [texts](licenses/songLucasXXX__tiny-voca-zh) [texts](licenses/zh-song) |
+| `zh-suqing2` | 中文：mili-tts，苏晴（第2版） | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Apache-2.0 (kevinzhow); learned from Qwen3-TTS, Apache-2.0 (a synthetic voice) [texts](licenses/zh-suqing2) |
 | `zh-suqing` | 中文：mili-tts，苏晴 | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Apache-2.0 (kevinzhow); learned from Qwen3-TTS, Apache-2.0 (a synthetic voice) [texts](licenses/zh-suqing) |
+| `zh-tw-man` | 中文（台灣）：luroufan-tts，男聲 | 1 | [Jakevin/luroufan-tts](https://huggingface.co/Jakevin/luroufan-tts) | Apache-2.0 (Jakevin); recordings: Common Voice, CC0-1.0 [texts](licenses/zh-tw-man) |
+| `zh-tw-woman` | 中文（台灣）：luroufan-tts，女聲 | 1 | [Jakevin/luroufan-tts](https://huggingface.co/Jakevin/luroufan-tts) | Apache-2.0 (Jakevin); recordings: Common Voice, CC0-1.0 [texts](licenses/zh-tw-woman) |
 | `zh-warm` | 中文：tiny-voca-zh-warm | 1 | [Eddylin03/tiny-voca-zh-warm](https://huggingface.co/Eddylin03/tiny-voca-zh-warm) | Apache-2.0 (Eddylin03) [texts](licenses/Eddylin03__tiny-voca-zh-warm) [texts](licenses/zh-warm) |
 | `zh-xiao` | 中文：tiny-voca-zh（xiaoliukuailiu） | 2 | [github.com/xiaoliukuailiu/tiny-voca-zh](https://github.com/xiaoliukuailiu/tiny-voca-zh) | Apache-2.0 (xiaoliukuailiu) [texts](licenses/github.com__xiaoliukuailiu__tiny-voca-zh) [texts](licenses/zh-xiao) |
 | `zh-yuanqi` | 中文：chibi-cn-tts | 1 | [github.com/SwufeFox/chibi-cn-tts](https://github.com/SwufeFox/chibi-cn-tts) | Apache-2.0 (SwufeFox; chibi-tts by Simulacra) [texts](licenses/github.com__SwufeFox__chibi-cn-tts) [texts](licenses/zh-yuanqi) |

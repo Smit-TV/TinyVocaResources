@@ -1,0 +1,13 @@
+luroufan, a man: a Taiwan Mandarin voice of luroufan-tts by Jakevin
+https://github.com/Jakevin/luroufan-tts
+https://huggingface.co/Jakevin/luroufan-tts
+License: Apache-2.0 (see LICENSE-Apache-2.0.txt)
+
+Fine-tuned by the author on recordings of Common Voice 25 (zh-TW), CC0-1.0:
+https://huggingface.co/datasets/JacobLinCool/common_voice_25_zh-TW_taiwan_accent
+The network is that of chibi-tts (Simulacra Inc.), Apache-2.0, https://github.com/simulacra-inc/chibi-tts, which continues
+tiny-voca (Muhammed Nazeem), Apache-2.0, https://github.com/n4ze3m/tiny-voca.
+
+Do not use the voice to imitate the speaker of the recordings.
+
+Changed for Tiny Voca Fast: converted from GGUF (Q8_0) to ONNX; the silence before and after the speech is shorter.
