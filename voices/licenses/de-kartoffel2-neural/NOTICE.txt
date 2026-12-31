@@ -1,0 +1,6 @@
+Kartoffel-TinyVoca-Nano, version 0.3.4, 74 German voices, by Sebastian Bodza
+https://huggingface.co/SebastianBodza/Kartoffel-TinyVoca-Nano (revision 4e3b377d)
+License: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+
+The files are the author's own, unchanged (onnx/acoustic.onnx is called model.onnx here).
+The model was trained on synthetic speech.

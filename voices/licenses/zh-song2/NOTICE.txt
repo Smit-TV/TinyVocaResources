@@ -1,0 +1,16 @@
+tiny-voca-zh, version 2, a Chinese woman and man, by songLucasXXX
+https://huggingface.co/songLucasXXX/tiny-voca-zh (revision 06c0c2df)
+License: Apache License 2.0 (see LICENSE-Apache-2.0.txt)
+
+Changed for Tiny Voca Fast: converted from PyTorch to ONNX.
+
+---- Notice of the author ----
+
+# Notices
+
+This project is a Chinese-language adaptation of `tiny-voca` by Muhammed Nazeem.
+
+- Upstream project: <https://github.com/n4ze3m/tiny-voca>
+- Upstream license: Apache-2.0
+
+The teacher model used during data generation was `Qwen3-TTS-12Hz-1.7B`, obtained through ModelScope and released under Apache-2.0. The Chinese front-end, training data preparation, evaluation pipeline, and final Chinese model were created for this project.

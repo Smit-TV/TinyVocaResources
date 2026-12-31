@@ -1,6 +1,6 @@
 # Voices
 
-The files of 259 voice packages with 784 speakers, as Tiny Voca Fast installs them. They are assets of the release
+The files of 263 voice packages with 864 speakers, as Tiny Voca Fast installs them. They are assets of the release
 [voices-1](https://github.com/Smit-TV/TinyVocaResources/releases/tag/voices-1), named `package.file`: `en-ada.model.onnx` is `model.onnx`
 of the package `en-ada`.
 
@@ -45,6 +45,7 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `de-fraunhofer` | Deutsch: Fraunhofer IEM, 32 Stimmen | 32 | [Fraunhofer-IEM/tiny-voca-de-en](https://huggingface.co/Fraunhofer-IEM/tiny-voca-de-en) | Apache-2.0 (Fraunhofer IEM; designed voices of no real person, not for imitating anyone) [texts](licenses/Fraunhofer-IEM__tiny-voca-de-en) |
 | `de-g2p` | German reading model (apptor-g2p-de) | - | [apptor/apptor-tiny-tts-at](https://huggingface.co/apptor/apptor-tiny-tts-at) | Apache-2.0 (apptor) [texts](licenses/apptor__apptor-tiny-tts-at) |
 | `de-kartoffel-neural` | Deutsch: Kartoffel, 74 Stimmen | 74 | [SebastianBodza/Kartoffel-TinyVoca-Nano](https://huggingface.co/SebastianBodza/Kartoffel-TinyVoca-Nano) | CC-BY-4.0 (Sebastian Bodza) [texts](licenses/SebastianBodza__Kartoffel-TinyVoca-Nano) |
+| `de-kartoffel2-neural` | Deutsch: Kartoffel Nano 0.3.4, 74 Stimmen | 74 | [SebastianBodza/Kartoffel-TinyVoca-Nano](https://huggingface.co/SebastianBodza/Kartoffel-TinyVoca-Nano) | CC-BY-4.0 (Sebastian Bodza) [texts](licenses/de-kartoffel2-neural) |
 | `de-kartoffel-small-neural` | Deutsch: Kartoffel Small, 73 Stimmen | 73 | [SebastianBodza/Kartoffel-TinyVoca-Small](https://huggingface.co/SebastianBodza/Kartoffel-TinyVoca-Small) | CC-BY-4.0 (Sebastian Bodza; converted to ONNX) [texts](licenses/SebastianBodza__Kartoffel-TinyVoca-Small) [texts](licenses/de-kartoffel-small-neural) |
 | `de-small` | Deutsch: small_tts | 9 | [github.com/andrijaster/small_tts](https://github.com/andrijaster/small_tts) | small_tts model licence: not for commercial use (Copyright (c) 2026 Factory Group, Belgrade, Serbia, https://github.com/andrijaster/small_tts; converted to ONNX, the same terms). Recordings: FLEURS-R and Thorsten-Voice, CC-BY-4.0 [texts](licenses/github.com__andrijaster__small_tts) |
 | `de-tinyvoca` | Deutsch: tiny-voca-de | 2 | [github.com/marselnenaj/tiny-voca-de](https://github.com/marselnenaj/tiny-voca-de) | Apache-2.0 [texts](licenses/github.com__marselnenaj__tiny-voca-de) |
@@ -71,6 +72,7 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `en-parlando` | English: Parlando 5M | 3 | [DanielSuncost/parlando-5m](https://huggingface.co/DanielSuncost/parlando-5m) | Apache-2.0 (DanielSuncost; its neutral style only, weights in 16 bits) [texts](licenses/DanielSuncost__parlando-5m) [texts](licenses/en-parlando) |
 | `en-phonemizer` | English pronunciation dictionary (dizione) | - | [n4ze3m/tiny-voca](https://huggingface.co/n4ze3m/tiny-voca) | Apache-2.0; CMUdict and homograph data, see sources.json [texts](licenses/n4ze3m__tiny-voca) |
 | `en-pico2` | English: tiny-voca-pico, version 2 (F2, M2) | 2 | [SebastianBodza/tiny-voca-pico](https://huggingface.co/SebastianBodza/tiny-voca-pico) | Apache-2.0 (Sebastian Bodza; based on tiny-voca by n4ze3m, Apache-2.0) [texts](licenses/en-pico2) |
+| `en-pico3` | English: tiny-voca-pico, version 3 (F2, M2) | 2 | [SebastianBodza/tiny-voca-pico](https://huggingface.co/SebastianBodza/tiny-voca-pico) | Apache-2.0 (Sebastian Bodza; based on tiny-voca by n4ze3m, Apache-2.0) [texts](licenses/en-pico3) |
 | `en-pico` | English: tiny-voca-pico, faster (F2, M2) | 2 | [SebastianBodza/tiny-voca-pico](https://huggingface.co/SebastianBodza/tiny-voca-pico) | Apache-2.0 (Sebastian Bodza; based on tiny-voca by n4ze3m, Apache-2.0) [texts](licenses/en-pico) |
 | `en-pocket` | English: pocket-voices | 2 | [datmt24/pocket-voices](https://huggingface.co/datmt24/pocket-voices) | Apache-2.0 [texts](licenses/datmt24__pocket-voices) [texts](licenses/en-pocket) |
 | `en-sakhiya` | English: Sakhiya Laya EN | 1 | [NikitHamal/sakhiya-laya-en](https://huggingface.co/NikitHamal/sakhiya-laya-en) | Voice by Sakhiya (Nikit Hamal, https://github.com/NikitHamal/Sakhiya), Sakhiya Preview Model License 2.0: not for commercial use, not for training other voices, not for imitating real people. Say that the speech is synthetic where it could be taken for a person's [texts](licenses/en-sakhiya) |
@@ -244,6 +246,7 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `tr-zerre` | Türkçe: zerre-tts, 2 ses | 2 | [erkint/zerre-tts](https://huggingface.co/erkint/zerre-tts) | Apache-2.0 [texts](licenses/erkint__zerre-tts) |
 | `ur-roman` | اردو: tiny-urdu | 1 | [zafar205/tiny-urdu-tts-4.5-million-parameters](https://huggingface.co/zafar205/tiny-urdu-tts-4.5-million-parameters) | Apache-2.0 (zafar205); its recordings are CC-BY-NC-4.0. Not for commercial use. [texts](licenses/zafar205__tiny-urdu-tts-4.5-million-parameters) |
 | `ur-tinyvoca` | اردو: tiny-voca-urdu | 2 | [oddadmix/tiny-voca-urdu](https://huggingface.co/oddadmix/tiny-voca-urdu) | Apache-2.0 [texts](licenses/oddadmix__tiny-voca-urdu) [texts](licenses/ur-tinyvoca) |
+| `ur-tinyvoca2` | اردو: tiny-voca-urdu-v2 | 2 | [oddadmix/tiny-voca-urdu-v2](https://huggingface.co/oddadmix/tiny-voca-urdu-v2) | Apache-2.0 (oddadmix) [texts](licenses/ur-tinyvoca2) |
 | `uz-gapiring` | Oʻzbekcha: Gapiring Nano | 1 | [islomov/gapi-uz-gapiring-nano-v1](https://huggingface.co/islomov/gapi-uz-gapiring-nano-v1) | CC-BY-4.0 (islomov; tiny-voca, Apache-2.0; weights in 16 bits) [texts](licenses/islomov__gapi-uz-gapiring-nano-v1) [texts](licenses/uz-gapiring) |
 | `uz-lumo` | Oʻzbekcha: Lumo, 4 ovoz | 4 | [repli-ai/lumo-uzbek-tts](https://huggingface.co/repli-ai/lumo-uzbek-tts) | Apache-2.0 (Basyra Agent; converted to ONNX) [texts](licenses/repli-ai__lumo-uzbek-tts) [texts](licenses/uz-lumo) |
 | `uz-nano` | Oʻzbekcha: nano-uzbek-tts, 4 ovoz | 4 | [repli-ai/nano-uzbek-tts](https://huggingface.co/repli-ai/nano-uzbek-tts) | Apache-2.0 (Basyra Agent) [texts](licenses/repli-ai__nano-uzbek-tts) [texts](licenses/uz-nano) |
@@ -264,6 +267,7 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `zh-qora` | 中文: qora-voca-zh | 3 | [github.com/ValueMoonLab/qora-voca-zh](https://github.com/ValueMoonLab/qora-voca-zh) | Apache-2.0 [texts](licenses/github.com__ValueMoonLab__qora-voca-zh) |
 | `zh-small` | 中文: small_tts | 7 | [github.com/andrijaster/small_tts](https://github.com/andrijaster/small_tts) | small_tts model licence: not for commercial use (Copyright (c) 2026 Factory Group, Belgrade, Serbia, https://github.com/andrijaster/small_tts; converted to ONNX, the same terms). Recordings: FLEURS-R, CC-BY-4.0 [texts](licenses/github.com__andrijaster__small_tts) |
 | `zh-song` | 中文：tiny-voca-zh（songLucas） | 2 | [songLucasXXX/tiny-voca-zh](https://huggingface.co/songLucasXXX/tiny-voca-zh) | Apache-2.0 (songLucasXXX) [texts](licenses/songLucasXXX__tiny-voca-zh) [texts](licenses/zh-song) |
+| `zh-song2` | 中文：tiny-voca-zh（songLucas，第2版） | 2 | [songLucasXXX/tiny-voca-zh](https://huggingface.co/songLucasXXX/tiny-voca-zh) | Apache-2.0 (songLucasXXX) [texts](licenses/zh-song2) |
 | `zh-suqing2` | 中文：mili-tts，苏晴（第2版） | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Apache-2.0 (kevinzhow); learned from Qwen3-TTS, Apache-2.0 (a synthetic voice) [texts](licenses/zh-suqing2) |
 | `zh-suqing` | 中文：mili-tts，苏晴 | 1 | [kevinzhow/mili-tts](https://huggingface.co/kevinzhow/mili-tts) | Apache-2.0 (kevinzhow); learned from Qwen3-TTS, Apache-2.0 (a synthetic voice) [texts](licenses/zh-suqing) |
 | `zh-tw-man` | 中文（台灣）：luroufan-tts，男聲 | 1 | [Jakevin/luroufan-tts](https://huggingface.co/Jakevin/luroufan-tts) | Apache-2.0 (Jakevin); recordings: Common Voice, CC0-1.0 [texts](licenses/zh-tw-man) |

@@ -1,0 +1,8 @@
+tiny-voca-urdu-v2, an Urdu woman and man, by oddadmix
+https://huggingface.co/oddadmix/tiny-voca-urdu-v2 (revision 7ce3b248)
+License: Apache License 2.0 (see LICENSE-Apache-2.0.txt)
+
+Based on tiny-voca by Muhammed Nazeem (n4ze3m), Apache License 2.0: https://github.com/n4ze3m/tiny-voca
+Both voices are synthetic; as the author says, the training speech was generated with closed-source models.
+
+Changed for Tiny Voca Fast: converted from PyTorch to ONNX.
