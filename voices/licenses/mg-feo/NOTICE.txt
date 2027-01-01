@@ -1,0 +1,15 @@
+malagasy-tts ("Feo"), two Malagasy voices, by Flo976
+https://huggingface.co/Flo976/malagasy-tts (revision 0298f0f0)
+License of the model: Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+
+Changed here: the rise of the voice in questions, which the author's program works out, and the speed the author gives each voice are part
+of the model, so that it has the same inputs as the other voices.
+
+From the author's notice:
+- Architecture and export: tiny-voca by n4ze3m, Apache-2.0 (see LICENSE-Apache-2.0.txt), https://github.com/n4ze3m/tiny-voca
+- Letter and stress rules: mg-voca by darioooooo0o, Apache-2.0, https://huggingface.co/darioooooo0o/malagasy-tts-mgvoca
+- Teacher model: WAXAL VoxCPM2, https://huggingface.co/waxal-benchmarking/voxcpm2-all28-clean-full, and OpenBMB VoxCPM2, Apache-2.0
+- Readings used to adapt the teacher, and texts: Association MAIDI, CC BY 4.0, https://huggingface.co/assomaidi. Changes: resampled,
+  filtered, normalised. MAIDI does not endorse this model.
+- Texts: Global Voices in Malagasy, CC BY 3.0, https://mg.globalvoices.org
+Both voices are synthetic and belong to nobody. Tell listeners that they are listening to a synthetic voice.

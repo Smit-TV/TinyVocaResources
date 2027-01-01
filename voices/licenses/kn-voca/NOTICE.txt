@@ -1,0 +1,8 @@
+tiny-voca-kn, two Kannada voices, by damaru
+https://github.com/damaru/tiny-voca-kn (commit bbd6cde5, weights/kannada-v3-step20000.pt)
+License: Apache-2.0 (see LICENSE-Apache-2.0.txt)
+
+Built on tiny-voca by Muhammed Nazeem (n4ze3m) and Alpa by Ekansh Srivastva, both Apache-2.0.
+Recordings: AI4Bharat Rasa, CC BY 4.0, https://huggingface.co/datasets/ai4bharat/Rasa
+
+Changed here: converted from PyTorch to ONNX.

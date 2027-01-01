@@ -1,0 +1,11 @@
+siusiu-tts, Hong Kong Cantonese, female voice (F-micro, version 2.5), by the siusiu-tts contributors (chocochu)
+https://github.com/chocochu/siusiu-tts (commit 0a4e8fe9)
+License: Apache-2.0 (see LICENSE-Apache-2.0.txt). Copyright 2026 siusiu-tts contributors
+
+From the authors' notice:
+- The network comes from mili-tts (Kevin Zhou and contributors), chibi-tts (Sakasegawa / simulacra-inc) and tiny-voca (Muhammed Nazeem),
+  all Apache-2.0
+- The voice is synthetic: designed with Qwen3-TTS, its speech made with koelony/Pica-Qwen3-TTS-1.7B-Cantonese-HK-Preview, both Apache-2.0
+- Texts: Hong Kong Cantonese Corpus (K. K. Luke and May L. Y. Wong), CC BY 4.0, and Mozilla Common Voice, CC0-1.0
+
+Changed here: converted from 8-bit GGUF to ONNX with the same weights.
