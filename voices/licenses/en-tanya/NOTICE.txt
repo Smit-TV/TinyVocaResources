@@ -1,0 +1,6 @@
+Tanya, an English voice, made by Smit TV with Tiny Voca Voice Creator.
+License: free, for non-commercial use only.
+
+A voice made with Tiny Voca Voice Creator.
+Its training began from the model of huggingface.co/n4ze3m/tiny-voca, license Apache-2.0.
+Training code: github.com/n4ze3m/tiny-voca, Apache-2.0. Recordings: made with VoxCPM2, Apache-2.0. Sentences: Mozilla Common Voice, CC0.

@@ -1,6 +1,6 @@
 # Voices
 
-The files of 270 voice packages with 878 speakers, as Tiny Voca Fast installs them. They are assets of the release
+The files of 273 voice packages with 881 speakers, as Tiny Voca Fast installs them. They are assets of the release
 [voices-1](https://github.com/Smit-TV/TinyVocaResources/releases/tag/voices-1), named `package.file`: `en-ada.model.onnx` is `model.onnx`
 of the package `en-ada`.
 
@@ -53,6 +53,7 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `fraunhofer` | tiny-voca-de-en | - | [Fraunhofer-IEM/tiny-voca-de-en](https://huggingface.co/Fraunhofer-IEM/tiny-voca-de-en) | Apache-2.0 (Fraunhofer IEM) [texts](licenses/Fraunhofer-IEM__tiny-voca-de-en) [texts](licenses/fraunhofer) |
 | `el-tinyvoca` | Ελληνικά: tiny-voca-gr | 2 | [ComputationalLinguisticsPlatform/tiny-voca-gr](https://huggingface.co/ComputationalLinguisticsPlatform/tiny-voca-gr) | CC-BY-4.0 [texts](licenses/ComputationalLinguisticsPlatform__tiny-voca-gr) [texts](licenses/el-tinyvoca) |
 | `en-ada` | English: Ada | 1 | [abishek-aiml/ada-tts-english-4.5m](https://huggingface.co/abishek-aiml/ada-tts-english-4.5m) | Apache-2.0 (abishek-aiml); a designed voice, learned from Qwen3-TTS [texts](licenses/abishek-aiml__ada-tts-english-4.5m) |
+| `en-amber` | English: Amber | 1 | [github.com/Smit-TV/TinyVocaResources](https://github.com/Smit-TV/TinyVocaResources) | Free license, for non-commercial use only. Made by Smit TV with Tiny Voca Voice Creator; source: VoxCPM2 [texts](licenses/en-amber) |
 | `en-aula-emma` | English (UK): aula-voice, Emma | 1 | [github.com/lucasavila00/aula-voice](https://github.com/lucasavila00/aula-voice) | Apache-2.0 (Lucas Ávila); learned from Kokoro-82M, Apache-2.0 [texts](licenses/github.com__lucasavila00__aula-voice) |
 | `en-aula-george` | English (UK): aula-voice, George | 1 | [github.com/lucasavila00/aula-voice](https://github.com/lucasavila00/aula-voice) | Apache-2.0 (Lucas Ávila); learned from Ming-3.0-tts, MIT (inclusionAI) [texts](licenses/github.com__lucasavila00__aula-voice) [texts](licenses/en-aula-george) |
 | `en-aula-george2` | English (UK): aula-voice, George (version 2) | 1 | [github.com/lucasavila00/aula-voice](https://github.com/lucasavila00/aula-voice) | Apache-2.0 (Lucas Ávila); learned from Ming-3.0-tts, MIT (inclusionAI) [texts](licenses/en-aula-george2) |
@@ -81,7 +82,9 @@ If a voice is yours and you want it removed or credited in another way, please o
 | `en-small` | English: small_tts | 19 | [github.com/andrijaster/small_tts](https://github.com/andrijaster/small_tts) | small_tts model licence: not for commercial use (Copyright (c) 2026 Factory Group, Belgrade, Serbia, https://github.com/andrijaster/small_tts; converted to ONNX, the same terms). Recordings: FLEURS-R and LJ Speech, CC-BY-4.0 [texts](licenses/github.com__andrijaster__small_tts) |
 | `en-sobbie` | English: SobbieTTS (F, M) | 2 | [PatnaikAshish/SobbieTTS](https://huggingface.co/PatnaikAshish/SobbieTTS) | Apache-2.0 [texts](licenses/PatnaikAshish__SobbieTTS) |
 | `en-styles` | English: tiny-voca-english, 8 styles | 8 | [oddadmix/tiny-voca-english](https://huggingface.co/oddadmix/tiny-voca-english) | Apache-2.0 [texts](licenses/oddadmix__tiny-voca-english) |
+| `en-tanya` | English: Tanya | 1 | [github.com/Smit-TV/TinyVocaResources](https://github.com/Smit-TV/TinyVocaResources) | Free license, for non-commercial use only. Made by Smit TV with Tiny Voca Voice Creator; source: VoxCPM2 [texts](licenses/en-tanya) |
 | `en-tinyvoca` | English: tiny-voca (F2, M2) | 2 | [n4ze3m/tiny-voca](https://huggingface.co/n4ze3m/tiny-voca) | Apache-2.0 [texts](licenses/n4ze3m__tiny-voca) |
+| `en-will` | English: Will | 1 | [github.com/Smit-TV/TinyVocaResources](https://github.com/Smit-TV/TinyVocaResources) | Free license, for non-commercial use only. Made by Smit TV with Tiny Voca Voice Creator; source: VoxCPM2 [texts](licenses/en-will) |
 | `vocos` | Vocos | - | [github.com/Smit-TV/TinyVocaAndroid](https://github.com/Smit-TV/TinyVocaAndroid) | MIT (charactr/vocos-mel-24khz) [texts](licenses/vocos) |
 | `es-419` | Español (Latinoamérica): tiny-voca-es-419 | 1 | [github.com/EmmanuelRiveros/tiny-voca-es-419](https://github.com/EmmanuelRiveros/tiny-voca-es-419) | Apache-2.0 [texts](licenses/github.com__EmmanuelRiveros__tiny-voca-es-419) |
 | `es-alpa` | Español (Argentina): alpa-es | 2 | [FranciscoCarlosErra/alpa-es](https://huggingface.co/FranciscoCarlosErra/alpa-es) | Apache-2.0 (recordings: OpenSLR 61 by Google, CC BY-SA 4.0) [texts](licenses/FranciscoCarlosErra__alpa-es) [texts](licenses/es-alpa) |
